@@ -54,7 +54,7 @@ webmaster_verifications:
   facebook: # fill in your Facebook verification code
 
 # Naver Search Advisor verification code (used in _includes/metadata-hook.html)
-naver_site_verification: # fill in your Naver verification code
+naver_site_verification: c457e54cb0e1c94ca26acc1604a33a8bab767a58
 
 # ↑ --------------------------
 # The end of `jekyll-seo-tag` settings
