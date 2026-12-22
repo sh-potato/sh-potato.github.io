@@ -1,0 +1,31 @@
+---
+---
+
+@use 'abstracts/variables' with (
+  $theme: '{{ site.theme_mode }}'
+);
+
+/* prettier-ignore */
+@use 'main
+{%- if jekyll.environment == 'production' -%}
+  .bundle
+{%- endif -%}
+';
+
+/* append your custom style below */
+
+/* 글 제목 아래 소개 글(description): 테마 기본 1.125rem보다 조금 작게 (2026-12-14) */
+.post-desc {
+  font-size: 1rem;
+}
+
+/* 그림 주석(그림 바로 다음 줄의 *기울인 글씨*): 테마 기본 가운데 정렬 대신 오른쪽 정렬 (2026-12-16) */
+.content a.popup + em {
+  text-align: right;
+}
+
+/* 글 위 썸네일의 대체 텍스트를 캡션으로 보여 주지 않는다(화면 낭독기는 alt를 읽는다) */
+div:has(> .preview-img) > figcaption,
+div:has(> a > .preview-img) > figcaption {
+  display: none;
+}
